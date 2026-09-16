@@ -1,5 +1,8 @@
 [Welcome to the NaturalVoiceSAPIAdapter wiki!](https://github.com/barionleg/NaturalVoiceSAPIAdapter/wiki/Home/)
 
+
+https://github.com/gexgd0419/NaturalVoiceSAPIAdapter/issues/75?timeline_page=1
+
 <img width="451" height="457" alt="Image" src="https://github.com/user-attachments/assets/00c72b48-1325-42e0-aeef-582a1f9ab30d" />
 <img width="819" height="741" alt="Image" src="https://github.com/user-attachments/assets/ecaa83a9-42c3-49a6-bd3e-abe67925b48c" />
 <img width="481" height="469" alt="Image" src="https://github.com/user-attachments/assets/b75ce58e-bbd4-4f3b-bd45-638769c520c1" />
