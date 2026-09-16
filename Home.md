@@ -1,5 +1,7 @@
 [Welcome to the NaturalVoiceSAPIAdapter wiki!](https://github.com/barionleg/NaturalVoiceSAPIAdapter/wiki/Home/)
 
+# release:  https://github.com/barionleg/NaturalVoiceSAPIAdapter/releases/tag/v0.2.9
+
 
 https://github.com/gexgd0419/NaturalVoiceSAPIAdapter/issues/75?timeline_page=1
 
